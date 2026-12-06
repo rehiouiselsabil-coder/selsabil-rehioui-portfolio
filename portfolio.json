@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 3,
+  "personal": {
+    "name": "Selsabil Rehioui",
+    "title": "project management student ",
+    "availability": "Open to internships",
+    "showGithubStats": true,
+    "photoUrl": "",
+    "photoX": 50,
+    "photoY": 50,
+    "photoZoom": 1,
+    "bio": "",
+    "email": "rehiouiselsabil@gmail.com",
+    "location": "",
+    "linkedin": "",
+    "github": "",
+    "otherLinks": []
+  },
+  "education": [
+    {
+      "id": "education-c7ab337e-428f-4b9b-b9bb-89bfac3b353c",
+      "institution": "university",
+      "degree": "project management ",
+      "graduationYear": 2026,
+      "description": ""
+    }
+  ],
+  "experience": [],
+  "skills": [
+    {
+      "id": "skill-a07568ce-41d5-4ae2-8342-540fc31a24ea",
+      "name": "",
+      "proficiency": "Beginner"
+    }
+  ],
+  "projects": [],
+  "publications": [],
+  "certifications": [],
+  "awards": [],
+  "customSections": [],
+  "visibility": {
+    "hero": true,
+    "about": true,
+    "education": true,
+    "experience": true,
+    "skills": true,
+    "projects": true,
+    "publications": true,
+    "certifications": true,
+    "awards": true,
+    "custom": true,
+    "contact": true
+  },
+  "sectionOrder": [
+    "about",
+    "education",
+    "experience",
+    "skills",
+    "projects",
+    "publications",
+    "certifications",
+    "awards",
+    "custom",
+    "contact"
+  ],
+  "sectionTitles": {},
+  "theme": {
+    "template": "modern",
+    "primaryColor": "#be185d",
+    "fontSet": "system",
+    "background": "glow",
+    "colorMode": "dark",
+    "surfaceRadius": "rounded",
+    "density": "comfortable",
+    "showNav": true,
+    "heroStyle": "classic"
+  },
+  "updatedAt": "2026-12-06T18:07:05.333Z"
+}
